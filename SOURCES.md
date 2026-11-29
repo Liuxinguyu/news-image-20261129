@@ -16,20 +16,20 @@ to reach 40 or 48.
 | H04 | Kazakhstan local (maslikhat) elections: polls close 20:00 Astana (= 15:00 UTC), counting begins | Trend.az, Kazinform, Astana Times, aqorda.kz |
 | E05 | Netanyahu–Eisenkot talks end without a deal after ~2 hours in Tel Aviv; no further meetings planned | Jerusalem Post, Times of Israel, Haaretz, AP |
 | K06 | Philippines coast guard accuses a Chinese survey ship of an illegal survey off Luzon | The Japan Times |
-| D07 | Tirana protests run a second straight day; 12 more injured Sunday after 60+ on Saturday | Reuters, UNN, EIN News |
+| D07 | Tirana protests run a second straight day; fresh clashes Sunday | Reuters, UNN, EIN News |
 | J08 | Lee Jae-myung reiterates that South Korea must reclaim wartime OPCON early | SBS News, Korea Times, NewsPim, IANS |
 | I09 | Dhaka court approves two more days' remand for ex-mayor Sayeed Khokon | TBS News, Dhaka Tribune, Times of Bangladesh, Jago News 24 |
 | I10 | Dhaka tribunal (ICT-1) hears Ziaul Ahsan's defence closing arguments | New Age, Daily Waadaa, Sara Bangla, Times of Bangladesh |
 | E11 | Tehran free-market dollar breaks 3,000,000 rials (about 3.04m by midday Tehran time) | Jerusalem Post, Al Jazeera, Coinpaper, 1news.az |
 | I12 | Bangladesh Bank explains the freeze of ~170,000 mobile financial service accounts in Gopalganj | TBS News, UNB, Sara Bangla, Prothom Alo |
 | B13 | Sheinbaum hands over 70+ Vivienda para el Bienestar homes at Villa El Cielo, Centro, Tabasco | Excélsior, Tabasco Hoy, Infobae |
-| B14 | San Juan residents report early-morning community blackouts (14,818 customers in the San Juan region) | 787daily (WAPA TV), Apagón Puerto Rico |
-| G15 | Ruto explains Kenya's SHA health pooling at a service in Malava (KSh2,000 in can fund KSh1m of care) | People Daily, Radio Generation |
-| G16 | Johannesburg believers rally against gender violence: National Day of Prayer, FNB Stadium, 82,000+ people, 30+ faith groups | SNL24, Joburg Etc, eNCA, SABC News |
-| A17 | San Francisco airport wind ground-delay programme; arrivals capped, average delay 96 min, max 213 min | FAA NAS status (via atisalerts), tml.news, deeparrival |
+| B14 | San Juan residents report early-morning community blackouts | 787daily (WAPA TV), Apagón Puerto Rico |
+| G15 | Ruto explains Kenya's SHA health pooling at a service in Malava | People Daily, Radio Generation |
+| G16 | Johannesburg believers rally against gender violence: National Day of Prayer, FNB Stadium | SNL24, Joburg Etc, eNCA, SABC News |
+| A17 | San Francisco airport wind ground-delay programme; FAA advisory signed 14:10 UTC (06:10 PST); arrivals capped | FAA NAS status (via atisalerts), tml.news, deeparrival |
 | F18 | Egypt's PM Madbouly chairs an extraordinary cabinet meeting on road safety after the Warraq tanker fire | Egypt Today, SEE News, Al Manassa |
 | J19 | Long March 6C launches four satellites from Taiyuan, 11:53 Beijing time (= 03:53 UTC) | Xinhua, China Daily, CCTV+, SANA |
-| A20 | SpaceX Falcon 9 launches the Cygnus XL freighter (NG-25) from Cape Canaveral, 10:47 EST (= 15:47 UTC) | NASA, Northrop Grumman, NASASpaceflight, Spaceflight Now |
+| A20 | SpaceX Falcon 9 launches the Cygnus XL freighter (NG-25) from Cape Canaveral, 10:47 EST (= 15:47 UTC); about 11,000 lb of cargo toward the ISS (NASA: approximately 11,000 pounds; corroborated by CBS) | NASA, Northrop Grumman, NASASpaceflight, Spaceflight Now, CBS |
 | C21 | Brazil's INMET issues an orange heavy-rain alert for São Paulo, Minas Gerais and Rio de Janeiro | INMET, Raislife, Particle News, alerts.live |
 | C22 | Esmeraldas voters wade through flooded streets to reach polling stations | Teleamazonas, Razón y Saber, AP |
 | K23 | Java rescue teams keep searching for two missing after the Banjarnegara landslide (BNPB update 10:30 WIB = 03:30 UTC) | Xinhua, Malay Mail, Antara Foto |
@@ -58,34 +58,68 @@ H Central Asia (H04 — the only region with one story) · I South Asia (I09, I1
 J East Asia (J08, J19) · K Southeast Asia (K06, K23) ·
 L Oceania (L24, L25, L26, L27).
 
-## UTC timeline — time provenance
+## UTC timeline — time provenance (v3, Round 4)
 
-Verified times: K23 03:30 (BNPB 10:30 WIB), J19 03:53 (11:53 Beijing),
-A20 15:47 (10:47 EST), H04 15:00 (20:00 Astana), C02 15:00 (CNE 10:00 Quito
-cutoff), D01 19:00 (Madrid 20:00 local), A17 14:10 (FAA advisory 06:10 PST),
-B14 12:24 (08:24 AST report), E11 09:20 (12:50 Tehran).
-Approximate times (daypart confirmed, minute approximate): K06 03:43
-(discussion-verified post time), E05 08:00 (morning meeting; JPost 10:02 IST),
-G15 13:30 (afternoon service; article 16:26 EAT), F18 14:00 (daytime cabinet
-meeting; published 16:41 Cairo).
-Deviation from the frozen Round 3 package: A17 was listed at 18:43, but that
-time could not be verified; the verified FAA advisory time 14:10 UTC is used
-instead, so A17 moves from the 18:00–24:00 bucket to 12:00–18:00. Bucket
-counts are therefore 00–06: 3, 06–12: 2, 12–18: 7, 18–24: 1, date-confirmed
-(no exact time): 14 — 27 in total. K23 was listed at 04:00; the BNPB
-timestamp is 10:30 WIB = 03:30 UTC, so 03:30 is used.
+Timed (10): K23 03:30 (BNPB 10:30 WIB — search status as of that time),
+K06 03:43 (discussion-verified post time), J19 03:53 (11:53 Beijing),
+E11 09:09 (Navasan market quote), A17 14:10 (FAA advisory signed;
+original "SIGNATURE: 26/11/29 14:10"), C02 15:00 (CNE 10:00 Quito cutoff),
+H04 15:00 (20:00 Astana), A20 15:47 (10:47 EST), F18 15:50 (live record),
+D01 19:00 (Madrid 20:00 local). Bucket counts are therefore
+00–06: 3, 06–12: 1, 12–18: 5, 18–24: 1, date-confirmed (no exact time):
+17 — 27 in total.
+Round 4 removals from the timeline (minutes with no frozen source):
+E05 08:00 (only a lower bound of the 08–10 window), B14 12:24,
+G15 13:30 (past the frozen UTC upper bound 11:09; as local time it would
+be 10:30 UTC), F18 14:00 (1h50m before the 15:50 live record) → replaced
+by 15:50. E11 09:20 replaced by the Navasan quote time 09:09.
+A17 14:10 and K23 03:30 were accepted by Round 4 as verified times.
 
 ## Illustrations (12, all hand-drawn two-colour line art, 48×48px)
 
-Required 10: D01 ballot box + 20:00 clock, H04 ballot counting, B13 house key
-handover, B14 darkened windows, C22 voter wading, G15 health card + pooling,
-A17 windsock + airliner, J19 rocket + four satellites, A20 Cygnus freighter,
-K23 landslide search. Optional 2 (both built): F18 tanker + podium,
-L26 cricket stumps + scoreboard.
+Required 10: D01 ballot box + 20:00 clock (v3 redraw: clock face with the
+short hand at 8 and the long hand at 12, ballot paper entering the box;
+the v2 red-crosshair clock was rejected by Round 4), H04 ballot counting,
+B13 house key handover, B14 darkened windows, C22 voter wading,
+G15 health card + pooling, A17 windsock + airliner, J19 rocket + four
+satellites, A20 Cygnus freighter, K23 landslide search. Optional 2 (both
+built): F18 tanker + podium, L26 cricket stumps + scoreboard.
+
+## Map (v3, Round 4)
+
+Numbers are no longer inside the dots (v2 used 6.5px, below the 12px
+frozen standard). Each story has a small anchor dot (r=3.2) at its true
+location and its number outside the dot at 12px bold, joined by a leader
+line. Same-city stories share one anchor: Dhaka I09+I10, Sydney L24+L26
+(25 anchors, 27 leaders). K06 is a sea point: hollow circle. D01's
+anchor stays at Madrid (Puerta del Sol reference, 40.416878° N,
+3.703517° W); only its label moved, west over the Atlantic with a
+leader. Region letters D, E, F, G, I, J were repositioned to clear the
+new external labels.
 
 ## Numbering
 
 The 27 numbers (D01 + 26 body items) are generated from a single data table
 that drives the body, the world map and the UTC timeline, so the three sets
 are identical by construction. Verified by the render script: 27 unique
-numbers, body = map = timeline.
+numbers, body = map = timeline; 25 anchors, 27 leaders.
+
+## v3 changes (Round 4 fixes, P0/P1)
+
+- P0-1 timeline: E05, B14, G15 minutes removed (now date-confirmed);
+  E11 09:20 → 09:09 (Navasan market quote); F18 14:00 → 15:50 (live
+  record). New buckets 3/1/5/1/17 (10 timed, 17 untimed). Timeline
+  footnote labels A17 14:10 as "FAA advisory signed" and K23 03:30 as
+  "BNPB search status as of 10:30 WIB".
+- P0-2 C02 deck: "Poll stations set by 15:00 UTC." (statistics cutoff,
+  not counting).
+- P0-3 D01 icon redrawn (see Illustrations).
+- P0-4 unsourced numbers removed: B14 "14,800", G15 "KSh2,000 funds
+  KSh1m", G16 "82,000", A17 "96 min" and "40 kt", D07 "12 more
+  injured"; A20 keeps "About 11,000 lb" with "toward the ISS" (NASA
+  "approximately 11,000 pounds", CBS corroboration).
+- P0-5 H04 deck: "Ends 20:00 local; count begins."
+- P0-6 map rebuilt as external labels + leaders (see Map).
+- P1 footer: "numbers match the stories above"; column-bottom whitespace
+  accepted as-is; the current 8-section layout is adopted and recorded
+  here (see Sections).
