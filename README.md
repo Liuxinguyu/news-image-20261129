@@ -10,7 +10,7 @@ The front page is built from a single data table that drives the body, the
 world map and the UTC timeline, so all three carry the same 27 story numbers.
 Its lead story is Spain's mainland polls closing (Madrid 20:00 local /
 19:00 UTC). The map marks all 12 regions (A–L) with the 27 numbered stories;
-the timeline buckets them by UTC hour, with 14 stories listed as
+the timeline buckets them by UTC hour, with 17 stories listed as
 date-confirmed where no exact time could be verified. Twelve hand-drawn
 two-colour line illustrations accompany the stories. Every story was checked
 against at least two independent sources for 29 November 2026, local date

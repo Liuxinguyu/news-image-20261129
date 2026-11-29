@@ -14,15 +14,15 @@ to reach 40 or 48.
 | C02 | Ecuador voting tables all ready; CNE first report, 10:00 Quito cutoff (= 15:00 UTC) | EFE, National Electoral Council (CNE), Razón y Saber |
 | F03 | Algeria's FLN leads preliminary local results, announced Sunday by ANIE (7,981 municipal, 756 provincial seats) | Dzair Tube, Algerian Radio, APS |
 | H04 | Kazakhstan local (maslikhat) elections: polls close 20:00 Astana (= 15:00 UTC), counting begins | Trend.az, Kazinform, Astana Times, aqorda.kz |
-| E05 | Netanyahu–Eisenkot talks end without a deal after ~2 hours in Tel Aviv; no further meetings planned | Jerusalem Post, Times of Israel, Haaretz, AP |
+| E05 | Netanyahu–Eisenkot talks end without a deal after ~2 hours in Tel Aviv; no further meetings planned | Jerusalem Post, Times of Israel, Haaretz, AP; "held two-hour talks on Sunday in Tel Aviv" — Reuters https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/ ; "ended after some two hours" — Times of Israel https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours/ |
 | K06 | Philippines coast guard accuses a Chinese survey ship of an illegal survey off Luzon | The Japan Times |
 | D07 | Tirana protests run a second straight day; fresh clashes Sunday | Reuters, UNN, EIN News |
 | J08 | Lee Jae-myung reiterates that South Korea must reclaim wartime OPCON early | SBS News, Korea Times, NewsPim, IANS |
 | I09 | Dhaka court approves two more days' remand for ex-mayor Sayeed Khokon | TBS News, Dhaka Tribune, Times of Bangladesh, Jago News 24 |
 | I10 | Dhaka tribunal (ICT-1) hears Ziaul Ahsan's defence closing arguments | New Age, Daily Waadaa, Sara Bangla, Times of Bangladesh |
 | E11 | Tehran free-market dollar breaks 3,000,000 rials (about 3.04m by midday Tehran time) | Jerusalem Post, Al Jazeera, Coinpaper, 1news.az |
-| I12 | Bangladesh Bank explains the freeze of ~170,000 mobile financial service accounts in Gopalganj | TBS News, UNB, Sara Bangla, Prothom Alo |
-| B13 | Sheinbaum hands over 70+ Vivienda para el Bienestar homes at Villa El Cielo, Centro, Tabasco | Excélsior, Tabasco Hoy, Infobae |
+| I12 | Bangladesh Bank explains the freeze of mobile financial service accounts in Gopalganj — reported totals differ across outlets (background figure only, for source checking; not on the page) | UNB ~170,000: https://www.unb.com.bd/category/Business/around-170-lakh-mobile-banking-accounts-frozen-in-gopalganj-over-suspicious-transactions-bb/201561 ; Sara Bangla 170,000: https://en.sarabangla.net/bangladesh/post-56935/170000-mobile-banking-accounts-blocked-in-gopalganj/ ; TBS "over 1 lakh", officials say higher: https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious ; Dhaka Tribune "over 1.5 lakh", ~1 lakh in Gopalganj: https://www.dhakatribune.com/bangladesh/426102/bb-suspends-over-1.5-lakh-mfs-accounts-most ; Prothom Alo |
+| B13 | Sheinbaum hands over Vivienda para el Bienestar homes at Villa El Cielo, Centro, Tabasco — reported delivery counts differ across outlets (background figure only, for source checking; not on the page) | Excélsior 74: https://www.excelsior.com.mx/nacional/claudia-sheinbaum-entrega-viviendas-villa-cielo-tabasco ; Tabasco Hoy "las primeras 79 viviendas": https://www.tabascohoy.com/tiene-tabasco-mucho-gobernador-sheinbaum-reconoce-trabajo-de-javier-may/ ; Infobae "más de 70", notes counts vary, project total 2,176: https://www.infobae.com/mexico/2026/11/29/sheinbaum-entrega-mas-de-70-viviendas-del-bienestar-en-villahermosa-insus-regularizara-propiedades/?outputType=amp-type |
 | B14 | San Juan residents report early-morning community blackouts | 787daily (WAPA TV), Apagón Puerto Rico |
 | G15 | Ruto explains Kenya's SHA health pooling at a service in Malava | People Daily, Radio Generation |
 | G16 | Johannesburg believers rally against gender violence: National Day of Prayer, FNB Stadium | SNL24, Joburg Etc, eNCA, SABC News |
@@ -33,7 +33,7 @@ to reach 40 or 48.
 | C21 | Brazil's INMET issues an orange heavy-rain alert for São Paulo, Minas Gerais and Rio de Janeiro | INMET, Raislife, Particle News, alerts.live |
 | C22 | Esmeraldas voters wade through flooded streets to reach polling stations | Teleamazonas, Razón y Saber, AP |
 | K23 | Java rescue teams keep searching for two missing after the Banjarnegara landslide (BNPB update 10:30 WIB = 03:30 UTC) | Xinhua, Malay Mail, Antara Foto |
-| L24 | Von Dellingshausen wins the Australian PGA Championship at The Lakes, Sydney, by two shots | Golf Australia, Golf Channel, AP, Channel News Asia |
+| L24 | Von Dellingshausen wins the Australian PGA Championship at The Lakes, Sydney, by two shots | Golf Australia, Golf Channel, AP, Channel News Asia; "finished 16-under, two shots ahead" — Reuters report via CNA https://www.channelnewsasia.com/sport/von-dellingshausen-overcomes-late-nerves-win-australian-pga-championship-6590531 ; same Reuters report via Devdiscourse https://www.devdiscourse.com/article/international/4013571-golf-von-dellingshausen-overcomes-late-nerves-to-win-australian-pga-championship?amp (no direct reuters.com or abc.net.au article URL surfaced in search) |
 | L25 | Feeney wins the Adelaide Supercars finale and the championship by 43 points | Supercars.com, Speedcafe, Autosport, AAP |
 | L26 | England beat Australia by seven runs in Sydney to seal the T20 series 3–1 | Reuters, ESPNcricinfo, Cricbuzz, cricket.com.au |
 | L27 | Hobart Hurricanes win off the last ball to eliminate Adelaide from the WBBL finals race | Hobart Hurricanes (official), ESPNcricinfo, AAP, CricTracker |
@@ -90,8 +90,10 @@ built): F18 tanker + podium, L26 cricket stumps + scoreboard.
 Numbers are no longer inside the dots (v2 used 6.5px, below the 12px
 frozen standard). Each story has a small anchor dot (r=3.2) at its true
 location and its number outside the dot at 12px bold, joined by a leader
-line. Same-city stories share one anchor: Dhaka I09+I10, Sydney L24+L26
-(25 anchors, 27 leaders). K06 is a sea point: hollow circle. D01's
+line. Same-city stories share one anchor: Dhaka I09+I10+I12, Sydney L24+L26,
+Adelaide L25+L27 (23 anchors, 27 leaders). Sydney and Adelaide anchors sit
+on land at the cities; labels may sit offshore. K06 is a sea point: hollow
+circle. D01's
 anchor stays at Madrid (Puerta del Sol reference, 40.416878° N,
 3.703517° W); only its label moved, west over the Atlantic with a
 leader. Region letters D, E, F, G, I, J were repositioned to clear the
@@ -102,7 +104,7 @@ new external labels.
 The 27 numbers (D01 + 26 body items) are generated from a single data table
 that drives the body, the world map and the UTC timeline, so the three sets
 are identical by construction. Verified by the render script: 27 unique
-numbers, body = map = timeline; 25 anchors, 27 leaders.
+numbers, body = map = timeline; 23 anchors, 27 leaders.
 
 ## v3 changes (Round 4 fixes, P0/P1)
 
@@ -123,3 +125,31 @@ numbers, body = map = timeline; 25 anchors, 27 leaders.
 - P1 footer: "numbers match the stories above"; column-bottom whitespace
   accepted as-is; the current 8-section layout is adopted and recorded
   here (see Sections).
+
+## v3.1 changes (Round 5 fixes)
+
+- Map: I12 merged into the Dhaka anchor (I09+I10+I12 share one dot);
+  Sydney anchor moved onto land at the city (L24+L26 share it);
+  Adelaide anchor added on land at the city (L25+L27 share it).
+  Now 23 anchors, 27 leaders, 27 numbers (verified by the render script).
+- G16 deck: "Believers oppose gender violence." (the object lost when
+  "82,000" was removed in v3 is restored; no unsourced number).
+- D07 deck: "Police use tear gas as clashes return." (restored).
+- E05 deck: "Talks last about two hours." Direct links added to the
+  E05 row: Reuters "held two-hour talks on Sunday in Tel Aviv" and
+  Times of Israel "ended after some two hours".
+- L24 "Two-shot" kept as-is; direct links added to the L24 row
+  (Reuters report via CNA and via Devdiscourse; no direct reuters.com
+  or abc.net.au article URL surfaced in search).
+- I12 and B13 figures stay in this source table only, never on the page:
+  I12 notes the reported account totals differ across outlets; B13 notes
+  the reported delivery counts differ (per-outlet figures and links
+  listed next to each figure).
+- Timeline: a one-line legend was added under the footnote, defining what
+  each timed entry marks (K06 post; J19/A20 liftoff; E11 quote; C02 stats
+  cutoff; H04/D01 polls close; F18 live record). No minutes or buckets
+  changed.
+- README.md: "14 stories listed as date-confirmed" corrected to 17
+  (the SOURCES.md timeline section already said 17).
+- D01 ballot-box icon: the red line inside the box is waived by Round 5,
+  unchanged.
