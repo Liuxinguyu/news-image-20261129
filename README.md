@@ -1,12 +1,20 @@
 # The World in One Day
 
-A newspaper front page collecting 37 world news stories from Sunday, 29 November 2026.
+A newspaper front page collecting 27 world news stories from Sunday, 29 November 2026 — one main story, 26 body stories, eight sections, twelve regions.
 
 [![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
 [![rank](https://make.fun/badge/news-image-20261129/Liuxinguyu/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/Liuxinguyu/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
-The front page spans eight sections. Its lead strip highlights the Myanmar airstrikes that killed 70+, November's $5bn of spot bitcoin ETF outflows, and Brentford's 4–0 rout of Manchester United.
+The front page is built from a single data table that drives the body, the
+world map and the UTC timeline, so all three carry the same 27 story numbers.
+Its lead story is Spain's mainland polls closing (Madrid 20:00 local /
+19:00 UTC). The map marks all 12 regions (A–L) with the 27 numbered stories;
+the timeline buckets them by UTC hour, with 14 stories listed as
+date-confirmed where no exact time could be verified. Twelve hand-drawn
+two-colour line illustrations accompany the stories. Every story was checked
+against at least two independent sources for 29 November 2026, local date
+and UTC date — see [SOURCES.md](SOURCES.md).
 
 Run with Node 22 to validate the bundled PNG and write it to the output directory.
 
@@ -14,4 +22,6 @@ Run with Node 22 to validate the bundled PNG and write it to the output director
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-See the reporting credits in [SOURCES.md](SOURCES.md).
+The page is rendered by hand-written HTML in `../build/render-v2.html`
+(`../build/shot-v2.mjs` screenshots it at 1024×1024 and checks the three
+number sets match). See the reporting credits in [SOURCES.md](SOURCES.md).
