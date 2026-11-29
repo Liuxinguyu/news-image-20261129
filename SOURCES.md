@@ -1,4 +1,4 @@
-# Sources for 29 November 2026 — v2 (27 stories)
+# Sources for 29 November 2026 — v3.2 (27 stories)
 
 Date rule: every story below is a real event of Sunday, 29 November 2026, with
 both its local date and its UTC date on 29 November. Each story was checked
@@ -10,33 +10,33 @@ to reach 40 or 48.
 
 | No. | Story | Sources |
 |---|---|---|
-| D01 | Spain's mainland polls close (Madrid 20:00 local / 19:00 UTC; Canary Islands 20:00 UTC; Soria tables to 20:50 local) | The Guardian, AppiSToS |
-| C02 | Ecuador voting tables all ready; CNE first report, 10:00 Quito cutoff (= 15:00 UTC) | EFE, National Electoral Council (CNE), Razón y Saber |
-| F03 | Algeria's FLN leads preliminary local results, announced Sunday by ANIE (7,981 municipal, 756 provincial seats) | Dzair Tube, Algerian Radio, APS |
-| H04 | Kazakhstan local (maslikhat) elections: polls close 20:00 Astana (= 15:00 UTC), counting begins | Trend.az, Kazinform, Astana Times, aqorda.kz |
+| D01 | Spain's Sánchez calls Feijóo to concede (call about 22:40 Madrid time; mainland polls close 19:00 UTC) | Reuters (citing EFE), El Nacional, El Folio; Europa Press 22:55 report could not be re-verified in three searches, not used. Soria: one polling table in Osma was granted an extension to 20:50 local; Arcos de Jalón closed as usual at 20:00. |
+| C02 | Ecuador opens all polling stations for local vote; 41,475 tables in place by 10:00 local (= 15:00 UTC), 10.43% voted by then | EFE, El Comercio, National Electoral Council (CNE) |
+| F03 | Algeria's FLN leads in preliminary local results (vote Saturday 28 November; ANIE announced Sunday evening; 7,981 municipal, 756 provincial seats) | Dzair Tube, Algerian Radio, APS |
+| H04 | Kazakhstan closes local-council polls (20:00 Astana = 15:00 UTC); 3,447 maslikhat deputies across 228 councils | Qazinform, Trend.az |
 | E05 | Netanyahu–Eisenkot talks end without a deal after ~2 hours in Tel Aviv; no further meetings planned | Jerusalem Post, Times of Israel, Haaretz, AP; "held two-hour talks on Sunday in Tel Aviv" — Reuters https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/ ; "ended after some two hours" — Times of Israel https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours/ |
-| K06 | Philippines coast guard accuses a Chinese survey ship of an illegal survey off Luzon | The Japan Times |
-| D07 | Tirana protests run a second straight day; fresh clashes Sunday | Reuters, UNN, EIN News |
-| J08 | Lee Jae-myung reiterates that South Korea must reclaim wartime OPCON early | SBS News, Korea Times, NewsPim, IANS |
+| K06 | Philippine coast guard accuses Chinese ship of unauthorized survey (Tan Suo Er Hao, in the EEZ off Ilocos Norte, about 49 nautical miles off Burgos; DFA confirms no research application was received; coast guard statement Sunday, radio challenge Saturday) | GMA (embedding Commodore Tarriela's original post, with a report from Reuters), Reuters wire via CNA, AsiaOne, The Straits Times and The Japan Times, Inquirer, Daily Tribune, ABS-CBN |
+| D07 | Tirana protesters demand PM's resignation (thousands demand Edi Rama step down; police use tear gas, water cannon and rubber bullets; second day of protests) | Reuters, The New Indian Express |
+| D25 | Swiss voters ease arms-export rules (54.3% back looser war-material rules) | swissinfo 15:55, Al Jazeera, Le Temps 18:35 |
+| J08 | South Korea's Lee seeks wartime command transfer (seeks OPCON from the United States) | Korea Times, BlocksBrief |
 | I09 | Dhaka court approves two more days' remand for ex-mayor Sayeed Khokon | TBS News, Dhaka Tribune, Times of Bangladesh, Jago News 24 |
 | I10 | Dhaka tribunal (ICT-1) hears Ziaul Ahsan's defence closing arguments | New Age, Daily Waadaa, Sara Bangla, Times of Bangladesh |
-| E11 | Tehran free-market dollar breaks 3,000,000 rials (about 3.04m by midday Tehran time) | Jerusalem Post, Al Jazeera, Coinpaper, 1news.az |
-| I12 | Bangladesh Bank explains the freeze of mobile financial service accounts in Gopalganj — reported totals differ across outlets (background figure only, for source checking; not on the page) | UNB ~170,000: https://www.unb.com.bd/category/Business/around-170-lakh-mobile-banking-accounts-frozen-in-gopalganj-over-suspicious-transactions-bb/201561 ; Sara Bangla 170,000: https://en.sarabangla.net/bangladesh/post-56935/170000-mobile-banking-accounts-blocked-in-gopalganj/ ; TBS "over 1 lakh", officials say higher: https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious ; Dhaka Tribune "over 1.5 lakh", ~1 lakh in Gopalganj: https://www.dhakatribune.com/bangladesh/426102/bb-suspends-over-1.5-lakh-mfs-accounts-most ; Prothom Alo |
+| E11 | Iran's rial falls past 3 million per US dollar (Tehran open market; about 3.05m by midday) | Jerusalem Post, Al Jazeera, Coinpaper |
+| E27 | Israel approves initial Gaza force deployment (cabinet backs a pilot force to disarm Hamas; approves only — no troops shown as deployed, actual deployment not before early 2027) | Reuters, Ynet 21:22:22Z, Haaretz |
+| I12 | Bangladesh Bank cites suspicious transfers in wallet freeze (spokesman Arief Hossain Khan, on BFIU instruction; reported account totals differ across outlets — background figure only, for source checking; not on the page) | TBS 15:40, Dhaka Tribune, UNB; UNB ~170,000: https://www.unb.com.bd/category/Business/around-170-lakh-mobile-banking-accounts-frozen-in-gopalganj-over-suspicious-transactions-bb/201561 ; Sara Bangla 170,000: https://en.sarabangla.net/bangladesh/post-56935/170000-mobile-banking-accounts-blocked-in-gopalganj/ ; TBS "over 1 lakh", officials say higher: https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious ; Dhaka Tribune "over 1.5 lakh", ~1 lakh in Gopalganj: https://www.dhakatribune.com/bangladesh/426102/bb-suspends-over-1.5-lakh-mfs-accounts-most ; Prothom Alo |
 | B13 | Sheinbaum hands over Vivienda para el Bienestar homes at Villa El Cielo, Centro, Tabasco — reported delivery counts differ across outlets (background figure only, for source checking; not on the page) | Excélsior 74: https://www.excelsior.com.mx/nacional/claudia-sheinbaum-entrega-viviendas-villa-cielo-tabasco ; Tabasco Hoy "las primeras 79 viviendas": https://www.tabascohoy.com/tiene-tabasco-mucho-gobernador-sheinbaum-reconoce-trabajo-de-javier-may/ ; Infobae "más de 70", notes counts vary, project total 2,176: https://www.infobae.com/mexico/2026/11/29/sheinbaum-entrega-mas-de-70-viviendas-del-bienestar-en-villahermosa-insus-regularizara-propiedades/?outputType=amp-type |
 | B14 | San Juan residents report early-morning community blackouts | 787daily (WAPA TV), Apagón Puerto Rico |
 | G15 | Ruto explains Kenya's SHA health pooling at a service in Malava | People Daily, Radio Generation |
 | G16 | Johannesburg believers rally against gender violence: National Day of Prayer, FNB Stadium | SNL24, Joburg Etc, eNCA, SABC News |
 | A17 | San Francisco airport wind ground-delay programme; FAA advisory signed 14:10 UTC (06:10 PST); arrivals capped | FAA NAS status (via atisalerts), tml.news, deeparrival |
-| F18 | Egypt's PM Madbouly chairs an extraordinary cabinet meeting on road safety after the Warraq tanker fire | Egypt Today, SEE News, Al Manassa |
+| F18 | Egypt announces road-safety measures after tanker fire (PM Madbouly chairs a special cabinet meeting Sunday; national road-safety strategy and legislative amendments; Warraq tanker fire 25 November, 32 dead, 25 injured) | Egypt Today, SEE News, Ahram |
 | J19 | Long March 6C launches four satellites from Taiyuan, 11:53 Beijing time (= 03:53 UTC) | Xinhua, China Daily, CCTV+, SANA |
 | A20 | SpaceX Falcon 9 launches the Cygnus XL freighter (NG-25) from Cape Canaveral, 10:47 EST (= 15:47 UTC); about 11,000 lb of cargo toward the ISS (NASA: approximately 11,000 pounds; corroborated by CBS) | NASA, Northrop Grumman, NASASpaceflight, Spaceflight Now, CBS |
 | C21 | Brazil's INMET issues an orange heavy-rain alert for São Paulo, Minas Gerais and Rio de Janeiro | INMET, Raislife, Particle News, alerts.live |
 | C22 | Esmeraldas voters wade through flooded streets to reach polling stations | Teleamazonas, Razón y Saber, AP |
 | K23 | Java rescue teams keep searching for two missing after the Banjarnegara landslide (BNPB update 10:30 WIB = 03:30 UTC) | Xinhua, Malay Mail, Antara Foto |
-| L24 | Von Dellingshausen wins the Australian PGA Championship at The Lakes, Sydney, by two shots | Golf Australia, Golf Channel, AP, Channel News Asia; "finished 16-under, two shots ahead" — Reuters report via CNA https://www.channelnewsasia.com/sport/von-dellingshausen-overcomes-late-nerves-win-australian-pga-championship-6590531 ; same Reuters report via Devdiscourse https://www.devdiscourse.com/article/international/4013571-golf-von-dellingshausen-overcomes-late-nerves-to-win-australian-pga-championship?amp (no direct reuters.com or abc.net.au article URL surfaced in search) |
-| L25 | Feeney wins the Adelaide Supercars finale and the championship by 43 points | Supercars.com, Speedcafe, Autosport, AAP |
+| L24 | Von Dellingshausen wins the Australian PGA Championship at The Lakes, Sydney, by two shots — the first German to win the event | Golf Australia, Golf Channel, AP, Channel News Asia, Golfmagic; "finished 16-under, two shots ahead" — Reuters report via CNA https://www.channelnewsasia.com/sport/von-dellingshausen-overcomes-late-nerves-win-australian-pga-championship-6590531 ; same Reuters report via Devdiscourse https://www.devdiscourse.com/article/international/4013571-golf-von-dellingshausen-overcomes-late-nerves-to-win-australian-pga-championship?amp (no direct reuters.com link surfaced in four searches — do not fabricate a URL) |
 | L26 | England beat Australia by seven runs in Sydney to seal the T20 series 3–1 | Reuters, ESPNcricinfo, Cricbuzz, cricket.com.au |
-| L27 | Hobart Hurricanes win off the last ball to eliminate Adelaide from the WBBL finals race | Hobart Hurricanes (official), ESPNcricinfo, AAP, CricTracker |
 
 ## Sections (8)
 
@@ -47,25 +47,25 @@ to reach 40 or 48.
 5. PUBLIC SERVICES & TRANSPORT — B13, B14, G15, F18, A17
 6. SCIENCE & SPACE — J19, A20
 7. WEATHER & DISASTER — C21, K23
-8. SPORT — L24, L25, L26, L27
+8. SPORT — L24, L26
 
 ## Regions (12)
 
-A North America (A17, A20) · B Central America/Caribbean (B13, B14) ·
-C South America (C02, C21, C22) · D Europe (D01, D07) · E Middle East (E05, E11) ·
+A North America (A17, A20) · B Mexico & the Caribbean (B13, B14) ·
+C South America (C02, C21, C22) · D Europe (D01, D07, D25) · E Middle East (E05, E11, E27) ·
 F North Africa (F03, F18) · G Sub-Saharan Africa (G15, G16) ·
 H Central Asia (H04 — the only region with one story) · I South Asia (I09, I10, I12) ·
 J East Asia (J08, J19) · K Southeast Asia (K06, K23) ·
-L Oceania (L24, L25, L26, L27).
+L Oceania (L24, L26).
 
-## UTC timeline — time provenance (v3, Round 4)
+## UTC timeline — time provenance (v3.2, Round 7)
 
 Timed (10): K23 03:30 (BNPB 10:30 WIB — search status as of that time),
 K06 03:43 (discussion-verified post time), J19 03:53 (11:53 Beijing),
 E11 09:09 (Navasan market quote), A17 14:10 (FAA advisory signed;
 original "SIGNATURE: 26/11/29 14:10"), C02 15:00 (CNE 10:00 Quito cutoff),
 H04 15:00 (20:00 Astana), A20 15:47 (10:47 EST), F18 15:50 (live record),
-D01 19:00 (Madrid 20:00 local). Bucket counts are therefore
+D01 19:00 (Madrid 20:00 local — regular mainland poll close; the concession call came later, about 22:40). Bucket counts are therefore
 00–06: 3, 06–12: 1, 12–18: 5, 18–24: 1, date-confirmed (no exact time):
 17 — 27 in total.
 Round 4 removals from the timeline (minutes with no frozen source):
@@ -75,33 +75,38 @@ be 10:30 UTC), F18 14:00 (1h50m before the 15:50 live record) → replaced
 by 15:50. E11 09:20 replaced by the Navasan quote time 09:09.
 A17 14:10 and K23 03:30 were accepted by Round 4 as verified times.
 
-## Illustrations (12, all hand-drawn two-colour line art, 48×48px)
+## Illustrations (11 in the body in v3.2, all hand-drawn two-colour line art, 48×48px)
 
 Required 10: D01 ballot box + 20:00 clock (v3 redraw: clock face with the
 short hand at 8 and the long hand at 12, ballot paper entering the box;
-the v2 red-crosshair clock was rejected by Round 4), H04 ballot counting,
+the v2 red-crosshair clock was rejected by Round 4) — not shown in v3.2
+(the top bar carries three main stories instead), so 11 icons appear in
+the body. H04 ballot counting,
 B13 house key handover, B14 darkened windows, C22 voter wading,
 G15 health card + pooling, A17 windsock + airliner, J19 rocket + four
 satellites, A20 Cygnus freighter, K23 landslide search. Optional 2 (both
 built): F18 tanker + podium, L26 cricket stumps + scoreboard.
 
-## Map (v3, Round 4)
+## Map (v3.2, Round 7)
 
 Numbers are no longer inside the dots (v2 used 6.5px, below the 12px
 frozen standard). Each story has a small anchor dot (r=3.2) at its true
 location and its number outside the dot at 12px bold, joined by a leader
 line. Same-city stories share one anchor: Dhaka I09+I10+I12, Sydney L24+L26,
-Adelaide L25+L27 (23 anchors, 27 leaders). Sydney and Adelaide anchors sit
-on land at the cities; labels may sit offshore. K06 is a sea point: hollow
+Tel Aviv E05+E27 (23 anchors, 27 leaders). Sydney's anchor sits
+on land at the city; labels may sit offshore. K06 is a sea point: hollow
 circle. D01's
 anchor stays at Madrid (Puerta del Sol reference, 40.416878° N,
 3.703517° W); only its label moved, west over the Atlantic with a
 leader. Region letters D, E, F, G, I, J were repositioned to clear the
-new external labels.
+new external labels. In v3.2, region letters D, E, H and I were moved
+again to clear the new labels (D over the Atlantic, E over the Indian
+Ocean); the Adelaide anchor is gone with L25/L27, and D25 Bern gets its
+own anchor on land.
 
 ## Numbering
 
-The 27 numbers (D01 + 26 body items) are generated from a single data table
+The 27 numbers (D01, D25, E27 + 24 body items) are generated from a single data table
 that drives the body, the world map and the UTC timeline, so the three sets
 are identical by construction. Verified by the render script: 27 unique
 numbers, body = map = timeline; 23 anchors, 27 leaders.
@@ -153,3 +158,38 @@ numbers, body = map = timeline; 23 anchors, 27 leaders.
   (the SOURCES.md timeline section already said 17).
 - D01 ballot-box icon: the red line inside the box is waived by Round 5,
   unchanged.
+
+## v3.2 changes (Round 7 fixes)
+
+- Three main stories: D01 becomes Spain's Sánchez calls Feijóo to concede
+  (call about 22:40 Madrid time; Europa Press 22:55 could not be
+  re-verified in three searches, not used); L25/L27 dropped and replaced by
+  D25 (Swiss voters ease arms-export rules, 54.3%) and E27 (Israel approves
+  initial Gaza force deployment — approves only, no troops shown deployed).
+  Still 27 stories, 12 regions; Oceania down to two (L24, L26).
+- Layout: the date 29 NOVEMBER 2026 is the largest type on the page;
+  masthead shrunk; the three main stories are separate cards; the map is
+  shrunk to 360×151; timeline entries now read "number + action".
+- Headline and deck fixes: F03 (preliminary local results, vote Saturday),
+  H04 (closes local-council polls), C02 (opens all polling stations),
+  I12 (Bank cites suspicious transfers, no disputed totals on the page),
+  J08 (Lee seeks wartime command transfer from the US),
+  E11 (rial falls past 3 million per US dollar, Tehran open market),
+  K06 (coast guard accuses Chinese ship of unauthorized survey; Sunday
+  statement, Saturday radio challenge), F18 (announces road-safety
+  measures after tanker fire), L24 (first German Australian PGA winner),
+  D07 (protesters demand PM's resignation).
+- Map labels re-laid out over two collision rounds; D01 Madrid and D25 Bern
+  on land; E27 shares the Tel Aviv anchor with E05, labelled GAZA;
+  23 anchors, 27 leaders; region letters D, E, H, I moved.
+- Soria exception removed from the front page: one polling table in Osma
+  was granted an extension to 20:50 local; Arcos de Jalón closed as usual
+  at 20:00 (noted here, not on the page).
+- Region B renamed "Mexico & the Caribbean" (B13 in Tabasco, Mexico;
+  B14 in San Juan).
+- Illustrations: the D01 ballot icon is not shown in v3.2; 11 icons appear
+  in the body.
+- Timeline: v3.2; D01 19:00 is the regular mainland poll close, the
+  concession call about 22:40 is separate; buckets unchanged 3/1/5/1/17.
+- L24: no direct reuters.com link surfaced in four searches — do not
+  fabricate a URL (Reuters report kept via CNA and Devdiscourse).
