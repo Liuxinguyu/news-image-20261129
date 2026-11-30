@@ -1,12 +1,13 @@
-# Sources for 29 November 2026 — v3.2 (27 stories)
+# Sources for 29 November 2026 — v3.3 (32 stories)
 
 Date rule: every story below is a real event of Sunday, 29 November 2026, with
 both its local date and its UTC date on 29 November. Each story was checked
 against at least two independent sources. The v1 table (37 stories) is
 superseded: its Myanmar and Taiwan items failed the date rule and were dropped
 in Rounds 1–3, and 29 of its 37 stories were dropped for the same or for
-insufficient evidence. The 27 below are the honest ceiling — nothing was added
-to reach 40 or 48.
+insufficient evidence. The 32 below are the honest ceiling — nothing was added
+to reach 40 or 48. Round 8 added five more verified stories (E28, D29, D30,
+I31, D32); the 35-story target was not reached — 32 is the new honest ceiling.
 
 | No. | Story | Sources |
 |---|---|---|
@@ -37,28 +38,34 @@ to reach 40 or 48.
 | K23 | Java rescue teams keep searching for two missing after the Banjarnegara landslide (BNPB update 10:30 WIB = 03:30 UTC) | Xinhua, Malay Mail, Antara Foto |
 | L24 | Von Dellingshausen wins the Australian PGA Championship at The Lakes, Sydney, by two shots — the first German to win the event | Golf Australia, Golf Channel, AP, Channel News Asia, Golfmagic; "finished 16-under, two shots ahead" — Reuters report via CNA https://www.channelnewsasia.com/sport/von-dellingshausen-overcomes-late-nerves-win-australian-pga-championship-6590531 ; same Reuters report via Devdiscourse https://www.devdiscourse.com/article/international/4013571-golf-von-dellingshausen-overcomes-late-nerves-to-win-australian-pga-championship?amp (no direct reuters.com link surfaced in four searches — do not fabricate a URL) |
 | L26 | England beat Australia by seven runs in Sydney to seal the T20 series 3–1 | Reuters, ESPNcricinfo, Cricbuzz, cricket.com.au |
+| E28 | Sweden's Artemis win the SailGP title in Abu Dhabi in their debut season ($2m victory; final raced Sunday in Abu Dhabi) | Reuters 2026/11/29 (result reported 12:02 UTC), NYT Athletic, Sailweb, SailGP official |
+| D29 | Italy beat Spain 2–1 in the Davis Cup final in Bologna (fourth straight title; deciding doubles) | ANSA (local 22:58 = 21:58 UTC), Reuters, BBC, Olympics.com |
+| D30 | Russian strike hits a Nova Poshta parcel depot in Kharkiv (terminal and parked cars catch fire; about midday local, about 10:00 UTC) | Suspilne (Ukraine public broadcaster, on-site reporter + witnesses), RBC-Ukraine (local officials + emergency services). Cross-night casualty totals and Russian interception figures are background only, never on the page. |
+| I31 | Thousands of displaced families march in Imphal, Manipur, demanding a safe return home (set off about 11:00 local from Keishampat = about 05:30 UTC) | Hindustan Times (signed report), local reporting |
+| D32 | Como beat Juventus 3–0 (Douvikas scores twice against ten-man Juve; kick-off 19:45 UTC, full time reported 21:37 UTC) | ANSA, Juventus match report, Reuters |
 
 ## Sections (8)
 
 1. ELECTIONS — C02, F03, H04, C22
-2. POLITICS & SOCIETY — E05, J08, K06, D07, G16
+2. POLITICS & SOCIETY — E05, J08, K06, D07, G16, D30, I31
 3. LAW & COURTS — I09, I10
 4. ECONOMY & MARKETS — E11, I12
 5. PUBLIC SERVICES & TRANSPORT — B13, B14, G15, F18, A17
 6. SCIENCE & SPACE — J19, A20
 7. WEATHER & DISASTER — C21, K23
-8. SPORT — L24, L26
+8. SPORT — L24, L26, E28, D29, D32
 
 ## Regions (12)
 
 A North America (A17, A20) · B Mexico & the Caribbean (B13, B14) ·
-C South America (C02, C21, C22) · D Europe (D01, D07, D25) · E Middle East (E05, E11, E27) ·
+C South America (C02, C21, C22) · D Europe (D01, D07, D25, D29, D30, D32) ·
+E Middle East (E05, E11, E27, E28) ·
 F North Africa (F03, F18) · G Sub-Saharan Africa (G15, G16) ·
-H Central Asia (H04 — the only region with one story) · I South Asia (I09, I10, I12) ·
+H Central Asia (H04 — the only region with one story) · I South Asia (I09, I10, I12, I31) ·
 J East Asia (J08, J19) · K Southeast Asia (K06, K23) ·
 L Oceania (L24, L26).
 
-## UTC timeline — time provenance (v3.2, Round 7)
+## UTC timeline — time provenance (v3.3, Round 8)
 
 Timed (10): K23 03:30 (BNPB 10:30 WIB — search status as of that time),
 K06 03:43 (discussion-verified post time), J19 03:53 (11:53 Beijing),
@@ -67,7 +74,10 @@ original "SIGNATURE: 26/11/29 14:10"), C02 15:00 (CNE 10:00 Quito cutoff),
 H04 15:00 (20:00 Astana), A20 15:47 (10:47 EST), F18 15:50 (live record),
 D01 19:00 (Madrid 20:00 local — regular mainland poll close; the concession call came later, about 22:40). Bucket counts are therefore
 00–06: 3, 06–12: 1, 12–18: 5, 18–24: 1, date-confirmed (no exact time):
-17 — 27 in total.
+22 — 32 in total. The five Round 8 stories (E28, D29, D30, I31, D32)
+have no verified minutes and join the date-confirmed group. Bucket
+labels shortened to "00–06 UTC" style; the date row's "(29 Nov, local &
+UTC)" suffix was removed (the footer states the date rule).
 Round 4 removals from the timeline (minutes with no frozen source):
 E05 08:00 (only a lower bound of the 08–10 window), B14 12:24,
 G15 13:30 (past the frozen UTC upper bound 11:09; as local time it would
@@ -75,11 +85,11 @@ be 10:30 UTC), F18 14:00 (1h50m before the 15:50 live record) → replaced
 by 15:50. E11 09:20 replaced by the Navasan quote time 09:09.
 A17 14:10 and K23 03:30 were accepted by Round 4 as verified times.
 
-## Illustrations (11 in the body in v3.2, all hand-drawn two-colour line art, 48×48px)
+## Illustrations (11 in the body in v3.3, all hand-drawn two-colour line art, 42×42px — shrunk from 48px to fit the 10-item columns)
 
 Required 10: D01 ballot box + 20:00 clock (v3 redraw: clock face with the
 short hand at 8 and the long hand at 12, ballot paper entering the box;
-the v2 red-crosshair clock was rejected by Round 4) — not shown in v3.2
+the v2 red-crosshair clock was rejected by Round 4) — not shown in v3.3
 (the top bar carries three main stories instead), so 11 icons appear in
 the body. H04 ballot counting,
 B13 house key handover, B14 darkened windows, C22 voter wading,
@@ -87,13 +97,13 @@ G15 health card + pooling, A17 windsock + airliner, J19 rocket + four
 satellites, A20 Cygnus freighter, K23 landslide search. Optional 2 (both
 built): F18 tanker + podium, L26 cricket stumps + scoreboard.
 
-## Map (v3.2, Round 7)
+## Map (v3.3, Round 8)
 
 Numbers are no longer inside the dots (v2 used 6.5px, below the 12px
 frozen standard). Each story has a small anchor dot (r=3.2) at its true
 location and its number outside the dot at 12px bold, joined by a leader
 line. Same-city stories share one anchor: Dhaka I09+I10+I12, Sydney L24+L26,
-Tel Aviv E05+E27 (23 anchors, 27 leaders). Sydney's anchor sits
+Tel Aviv E05+E27 (28 anchors, 32 leaders). Sydney's anchor sits
 on land at the city; labels may sit offshore. K06 is a sea point: hollow
 circle. D01's
 anchor stays at Madrid (Puerta del Sol reference, 40.416878° N,
@@ -102,14 +112,22 @@ leader. Region letters D, E, F, G, I, J were repositioned to clear the
 new external labels. In v3.2, region letters D, E, H and I were moved
 again to clear the new labels (D over the Atlantic, E over the Indian
 Ocean); the Adelaide anchor is gone with L25/L27, and D25 Bern gets its
-own anchor on land.
+own anchor on land. In v3.3, the Italy cluster was re-spaced so Bern,
+Como, Bologna and Tirana each keep their own dot — D25 Bern (196,41),
+D32 Como (202,47), D29 Bologna (209,52), D07 Tirana (215,57). D30
+Kharkiv's anchor sits on land in eastern Ukraine. E27 GAZA's label moved
+to the Indian Ocean (270,142) so the new Abu Dhabi (258,80) and Imphal
+(302,74) anchors stay clear; E05's label moved to (284,120), E28's to
+(258,124), I31's to (312,100). Region letter I moved (296,30)→(306,18)
+to clear D30's label. Label-label overlaps were checked by script
+(check-map-v4.mjs): none.
 
 ## Numbering
 
-The 27 numbers (D01, D25, E27 + 24 body items) are generated from a single data table
+The 32 numbers (D01, D25, E27 + 29 body items) are generated from a single data table
 that drives the body, the world map and the UTC timeline, so the three sets
-are identical by construction. Verified by the render script: 27 unique
-numbers, body = map = timeline; 23 anchors, 27 leaders.
+are identical by construction. Verified by the render script: 32 unique
+numbers, body = map = timeline; 28 anchors, 32 leaders.
 
 ## v3 changes (Round 4 fixes, P0/P1)
 
@@ -193,3 +211,35 @@ numbers, body = map = timeline; 23 anchors, 27 leaders.
   concession call about 22:40 is separate; buckets unchanged 3/1/5/1/17.
 - L24: no direct reuters.com link surfaced in four searches — do not
   fabricate a URL (Reuters report kept via CNA and Devdiscourse).
+
+## v3.3 changes (Round 8 fixes)
+
+- Five new verified stories (E28 SailGP, D29 Davis Cup, D30 Kharkiv,
+  I31 Manipur, D32 Como): 32 stories, the new honest ceiling — the
+  35-story target was not reached and no unverified story was added.
+  All five have no verified minutes and join the date-confirmed group
+  (22 now). SPORT is 5 stories, POLITICS & SOCIETY is 7; regions D (6),
+  E (4) and I (4) grow; still 12 regions, 11 with at least two stories.
+- Columns reflowed for 29 body stories: left ELECTIONS + ECONOMY &
+  MARKETS + SCIENCE & SPACE + WEATHER & DISASTER (10), middle POLITICS &
+  SOCIETY + LAW & COURTS (9), right PUBLIC SERVICES & TRANSPORT + SPORT
+  (10). Body type sizes unchanged; line-height 19→18px, item spacing
+  2→1px, section spacing trimmed, icons 48→42px to fit the 10-item
+  columns.
+- C02 headline shortened to "Ecuador opens all polling stations" so it
+  fits one line in the left column ("for local vote" is carried by the
+  deck and the ELECTIONS section). Four new decks shortened to fit one
+  line (D30, I31, E28, D32); facts unchanged.
+- Timeline footnote fixed: the A17/K23/K06 footnote was struck through
+  by the frame bottom line in v3.2 (timeline content overflowed the
+  176px row by ~12px). Row height 176→180px, bucket labels shortened,
+  footnote padding trimmed — the footnote now sits clear of the frame.
+- Map re-laid out (see Map): Italy cluster re-spaced, E27 GAZA label
+  moved to the Indian Ocean, E05/E28/I31 labels moved south; script
+  check finds no label-label overlaps.
+- L24: CNA and Devdiscourse carry the same Reuters wire report (already
+  recorded above); no direct reuters.com URL surfaced — do not fabricate
+  one.
+- D30 wording guardrail: only the single Kharkiv Nova Poshta incident is
+  on the page; cross-night casualty totals and Russian interception
+  figures stay in background only.
