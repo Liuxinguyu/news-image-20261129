@@ -1,13 +1,15 @@
-# Sources for 29 November 2026 — v3.3 (32 stories)
+# Sources for 29 November 2026 — v3.4 (42 stories)
 
 Date rule: every story below is a real event of Sunday, 29 November 2026, with
 both its local date and its UTC date on 29 November. Each story was checked
 against at least two independent sources. The v1 table (37 stories) is
 superseded: its Myanmar and Taiwan items failed the date rule and were dropped
 in Rounds 1–3, and 29 of its 37 stories were dropped for the same or for
-insufficient evidence. The 32 below are the honest ceiling — nothing was added
-to reach 40 or 48. Round 8 added five more verified stories (E28, D29, D30,
-I31, D32); the 35-story target was not reached — 32 is the new honest ceiling.
+insufficient evidence. The 42 below are the honest ceiling — nothing was added
+to reach 48. Round 8 added five more verified stories (E28, D29, D30,
+I31, D32), bringing the count to 32; the v3.4 fast round adds ten more
+verified stories (D33, D34, D37, D38, E35, E36, E37, A21, A22, A23) —
+42 is the new honest ceiling.
 
 | No. | Story | Sources |
 |---|---|---|
@@ -43,29 +45,39 @@ I31, D32); the 35-story target was not reached — 32 is the new honest ceiling.
 | D30 | Russian strike hits a Nova Poshta parcel depot in Kharkiv (terminal and parked cars catch fire; about midday local, about 10:00 UTC) | Suspilne (Ukraine public broadcaster, on-site reporter + witnesses), RBC-Ukraine (local officials + emergency services). Cross-night casualty totals and Russian interception figures are background only, never on the page. |
 | I31 | Thousands of displaced families march in Imphal, Manipur, demanding a safe return home (set off about 11:00 local from Keishampat = about 05:30 UTC) | Hindustan Times (signed report), local reporting |
 | D32 | Como beat Juventus 3–0 (Douvikas scores twice against ten-man Juve; kick-off 19:45 UTC, full time reported 21:37 UTC) | ANSA, Juventus match report, Reuters |
+| D33 | France beat South Africa 40-34 to win the inaugural Nations Championship final at Twickenham (Attissogbe scores the winning try with the last play; South Africa led 34-33 with a minute left) | Reuters 18:55:29Z 2026/11/29, CNA, AP via NBC Sports, Sky Sports |
+| D34 | Kremlin says Europe is hindering Ukraine peace efforts (Peskov, speaking to Belarus state TV on Sunday: Europeans refuse direct one-on-one talks, want a troop contingent) | Reuters, Arab News, The Straits Times |
+| D37 | Arsenal draw 2-2 with Manchester City (Havertz 40', Timber 83'; Haaland 34', Fernandez 48'; a late City penalty appeal turned down; Arsenal stay six points clear) | Reuters via CNA, AFP, Al Jazeera |
+| D38 | Everton hold Liverpool 1-1 in the 249th Merseyside derby (Szoboszlai 5'; Frimpong 25' own goal) | Reuters via CNA, AFP, Al Jazeera |
+| E35 | Pakistan army says troops have been sent to Saudi Arabia (send-off ceremony Saturday; ISPR statement Sunday; under the Makkah defence pact, after Houthi attacks) | Reuters, Dawn, Al Jazeera |
+| E36 | Jordan's top court upholds death sentences for the October church attack (Court of Cassation, Sunday; verdict final, cannot be appealed; three men, Hamoud/Karak). Death toll differs across sources — Reuters 9, Arab News 10 after one more death on Sunday — recorded here only, never on the page. | Reuters, Arab News, Al Arabiya |
+| E37 | OPEC+ fails to agree on 2027 quotas at Sunday's virtual meeting (Iraq holds up the capacity review; current output targets kept unchanged; no 2027 quotas listed) | Reuters, BusinessDay, Herald Business (Bloomberg) |
+| A21 | Aftershocks top 100 after the Los Angeles quake; Manhattan Beach pier reopens (Sunday update; the main 5.0 quake was Saturday 09:30 PT, so only Sunday developments are on the page) | AP via WFRV, CNN |
+| A22 | Houston beat Baltimore 26-23 in overtime (Fairbairn's 57-yard field goal; 1:00 PM ET kickoff = 18:00 UTC; no frozen finish time, so not in the timed group) | TSN, Field Level Media, FootballDB |
+| A23 | New York Giants beat Indianapolis 34-30 (Gipson's 67-yard punt-return touchdown; 1:00 PM ET kickoff = 18:00 UTC; no frozen finish time, so not in the timed group) | TSN, Field Level Media, FootballDB |
 
 ## Sections (8)
 
 1. ELECTIONS — C02, F03, H04, C22
-2. POLITICS & SOCIETY — E05, J08, K06, D07, G16, D30, I31
-3. LAW & COURTS — I09, I10
-4. ECONOMY & MARKETS — E11, I12
+2. POLITICS & SOCIETY — E05, J08, K06, D07, G16, D30, I31, D34, E35
+3. LAW & COURTS — I09, I10, E36
+4. ECONOMY & MARKETS — E11, I12, E37
 5. PUBLIC SERVICES & TRANSPORT — B13, B14, G15, F18, A17
 6. SCIENCE & SPACE — J19, A20
-7. WEATHER & DISASTER — C21, K23
-8. SPORT — L24, L26, E28, D29, D32
+7. WEATHER & DISASTER — C21, K23, A21
+8. SPORT — L24, L26, E28, D29, D32, D33, D37, D38, A22, A23
 
 ## Regions (12)
 
-A North America (A17, A20) · B Mexico & the Caribbean (B13, B14) ·
-C South America (C02, C21, C22) · D Europe (D01, D07, D25, D29, D30, D32) ·
-E Middle East (E05, E11, E27, E28) ·
+A North America (A17, A20, A21, A22, A23) · B Mexico & the Caribbean (B13, B14) ·
+C South America (C02, C21, C22) · D Europe (D01, D07, D25, D29, D30, D32, D33, D34, D37, D38) ·
+E Middle East (E05, E11, E27, E28, E35, E36, E37) ·
 F North Africa (F03, F18) · G Sub-Saharan Africa (G15, G16) ·
 H Central Asia (H04 — the only region with one story) · I South Asia (I09, I10, I12, I31) ·
 J East Asia (J08, J19) · K Southeast Asia (K06, K23) ·
 L Oceania (L24, L26).
 
-## UTC timeline — time provenance (v3.3, Round 8)
+## UTC timeline — time provenance (v3.4, fast round)
 
 Timed (10): K23 03:30 (BNPB 10:30 WIB — search status as of that time),
 K06 03:43 (discussion-verified post time), J19 03:53 (11:53 Beijing),
@@ -74,8 +86,11 @@ original "SIGNATURE: 26/11/29 14:10"), C02 15:00 (CNE 10:00 Quito cutoff),
 H04 15:00 (20:00 Astana), A20 15:47 (10:47 EST), F18 15:50 (live record),
 D01 19:00 (Madrid 20:00 local — regular mainland poll close; the concession call came later, about 22:40). Bucket counts are therefore
 00–06: 3, 06–12: 1, 12–18: 5, 18–24: 1, date-confirmed (no exact time):
-22 — 32 in total. The five Round 8 stories (E28, D29, D30, I31, D32)
-have no verified minutes and join the date-confirmed group. Bucket
+32 — 42 in total. The five Round 8 stories (E28, D29, D30, I31, D32)
+have no verified minutes and join the date-confirmed group, and the ten
+v3.4 stories (D33, D34, D37, D38, E35, E36, E37, A21, A22, A23) have
+none either (A22/A23 kicked off 13:00 ET = 18:00 UTC, but no frozen
+finish time, so they stay date-confirmed). Bucket
 labels shortened to "00–06 UTC" style; the date row's "(29 Nov, local &
 UTC)" suffix was removed (the footer states the date rule).
 Round 4 removals from the timeline (minutes with no frozen source):
@@ -85,7 +100,7 @@ be 10:30 UTC), F18 14:00 (1h50m before the 15:50 live record) → replaced
 by 15:50. E11 09:20 replaced by the Navasan quote time 09:09.
 A17 14:10 and K23 03:30 were accepted by Round 4 as verified times.
 
-## Illustrations (11 in the body in v3.3, all hand-drawn two-colour line art, 42×42px — shrunk from 48px to fit the 10-item columns)
+## Illustrations (19 in the body in v3.4, all hand-drawn two-colour line art, 36×36px — shrunk from 42px to fit the 13-item columns)
 
 Required 10: D01 ballot box + 20:00 clock (v3 redraw: clock face with the
 short hand at 8 and the long hand at 12, ballot paper entering the box;
@@ -95,7 +110,10 @@ the body. H04 ballot counting,
 B13 house key handover, B14 darkened windows, C22 voter wading,
 G15 health card + pooling, A17 windsock + airliner, J19 rocket + four
 satellites, A20 Cygnus freighter, K23 landslide search. Optional 2 (both
-built): F18 tanker + podium, L26 cricket stumps + scoreboard.
+built): F18 tanker + podium, L26 cricket stumps + scoreboard. v3.4 adds six
+new designs (eight fields): rugby ball + trophy (D33), football (D37/D38
+share), American-football helmet (A22/A23 share), scales (E36), oil barrel
+(E37), quake waveform (A21). D34 and E35 have no icon.
 
 ## Map (v3.3, Round 8)
 
@@ -103,7 +121,7 @@ Numbers are no longer inside the dots (v2 used 6.5px, below the 12px
 frozen standard). Each story has a small anchor dot (r=3.2) at its true
 location and its number outside the dot at 12px bold, joined by a leader
 line. Same-city stories share one anchor: Dhaka I09+I10+I12, Sydney L24+L26,
-Tel Aviv E05+E27 (28 anchors, 32 leaders). Sydney's anchor sits
+Tel Aviv E05+E27, London D33+D37 (37 anchors, 42 leaders). Sydney's anchor sits
 on land at the city; labels may sit offshore. K06 is a sea point: hollow
 circle. D01's
 anchor stays at Madrid (Puerta del Sol reference, 40.416878° N,
@@ -122,12 +140,24 @@ to the Indian Ocean (270,142) so the new Abu Dhabi (258,80) and Imphal
 to clear D30's label. Label-label overlaps were checked by script
 (check-map-v4.mjs): none.
 
+In v3.4, nine new anchors join: London D33+D37 share one dot (202,16),
+Liverpool D38 (199,8), Moscow D34 (235,24), Riyadh E35 (248,80), Amman
+E36 (238,64), Vienna E37 (213,41), Los Angeles A21 (60,70), Houston A22
+(78,74), Indianapolis A23 (95,62). London and Liverpool sit north of the
+Bern label because their true positions fall under the D25 BERN and
+D01 MADRID labels; Moscow sits at (235,24) for the same reason (its first
+position, (237,28), clipped the E11 label by 2.2px). Labels re-laid out
+over three collision rounds (check-map-v5.mjs): no label-label overlaps,
+no close dot pairs. The six v3.3 label-dot overlaps remain, all
+pre-existing and unchanged: I09×H04 point, I10×J19 point (0.3px),
+E11×H04 point, E11×D30 point (1.2px), A20×C02 point, A20×C22 point.
+
 ## Numbering
 
-The 32 numbers (D01, D25, E27 + 29 body items) are generated from a single data table
+The 42 numbers (D01, D25, E27 + 39 body items) are generated from a single data table
 that drives the body, the world map and the UTC timeline, so the three sets
-are identical by construction. Verified by the render script: 32 unique
-numbers, body = map = timeline; 28 anchors, 32 leaders.
+are identical by construction. Verified by the render script: 42 unique
+numbers, body = map = timeline; 37 anchors, 42 leaders.
 
 ## v3 changes (Round 4 fixes, P0/P1)
 
@@ -243,3 +273,38 @@ numbers, body = map = timeline; 28 anchors, 32 leaders.
 - D30 wording guardrail: only the single Kharkiv Nova Poshta incident is
   on the page; cross-night casualty totals and Russian interception
   figures stay in background only.
+
+## v3.4 changes (fast round, single pass)
+
+- Ten new verified stories (D33, D34, D37, D38, E35, E36, E37, A21, A22,
+  A23): 42 stories, the new honest ceiling — the 48-story target was not
+  reached and no unverified story was added (the rejected candidates from
+  the prep — Myanmar airstrike, Hormuz tanker, Duterte ICC, Uganda Ebola
+  trial, Albanese Mexico, Honduras bus, Taiwan local elections, LA main
+  quake, Messi parade, Crete migrants, Zelenskyy video, NZ–India Test —
+  stay out for date-rule or single-source reasons).
+- Columns reflowed for 39 body stories: 13/13/13. Left ELECTIONS +
+  POLITICS & SOCIETY (13), middle ECONOMY & MARKETS + PUBLIC SERVICES &
+  TRANSPORT + SCIENCE & SPACE + WEATHER & DISASTER (13), right LAW &
+  COURTS + SPORT (13). Body line-height 18→17px, section-header
+  line-height 16px, section margin trimmed, icons 42→36px to fit the
+  13-item columns; all three columns measure exactly 581px.
+- Four headlines shortened to fit one line (D33 "France win first Nations
+  final", A22 "Houston beat Baltimore in OT", E37 "OPEC+ fails on 2027
+  quotas", A21 "Aftershocks top 100 in LA"); facts unchanged. E35 deck
+  rewritten to "Military announced Sunday deployment." (send-off
+  ceremony Saturday, ISPR statement Sunday).
+- Timeline: date-confirmed 22→32; timed 10 unchanged; buckets 3/1/5/1
+  unchanged. Timeline rows 12.5→12px, line-height 15→14px to fit the
+  32 date chips (content 120px).
+- Map re-laid out (see Map): 9 new anchors, 37 anchors / 42 leaders;
+  script check finds no label-label overlaps and no close dot pairs.
+- E36 wording guardrail: death toll differs across sources (Reuters 9,
+  Arab News 10 after one more death on Sunday) — recorded in the E36 row
+  above only, never on the page (same treatment as I12/B13).
+- A21 edge note: the main 5.0 quake was Saturday 09:30 PT; only Sunday
+  developments (aftershocks top 100, Manhattan Beach pier reopens) are on
+  the page. If a stricter reading is applied, A21 is the first cut
+  (42→41 still in the 39–48 range).
+- Icons: six new designs, eight fields (see Illustrations); D34 and E35
+  have no icon.
